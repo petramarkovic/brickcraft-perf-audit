@@ -441,16 +441,8 @@
     <h2>At a glance</h2>
     <div class="summary-grid">
       <div class="summary-stat">
-        <div class="big good">−10.9s</div>
-        <div class="desc">LCP improvement<br>(18.5s → 7.6s)</div>
-      </div>
-      <div class="summary-stat">
-        <div class="big good">−18.3s</div>
-        <div class="desc">Main-thread work<br>(26.7s → 8.4s)</div>
-      </div>
-      <div class="summary-stat">
-        <div class="big good">−3.0s</div>
-        <div class="desc">JS execution time<br>(6.6s → 3.6s)</div>
+        <div class="big good">−7.6s</div>
+        <div class="desc">LCP improvement<br>(18.5s → 10.9s)</div>
       </div>
       <div class="summary-stat">
         <div class="big good">+9</div>
@@ -461,8 +453,8 @@
         <div class="desc">SEO score<br>(92 → 100)</div>
       </div>
       <div class="summary-stat">
-        <div class="big warn">+4</div>
-        <div class="desc">Performance score<br>(36 → 40)</div>
+        <div class="big warn">+11</div>
+        <div class="desc">Performance score<br>(36 → 47)</div>
       </div>
     </div>
   </div>
@@ -486,9 +478,9 @@
         <div class="score-arrow">→</div>
         <div class="score-after-wrap">
           <div class="score-circle orange" style="color:#ffa400">
-            40<span class="label">after</span>
+            47<span class="label">after</span>
           </div>
-          <span class="score-diff diff-up">+4</span>
+          <span class="score-diff diff-up">+11</span>
         </div>
       </div>
     </div>
@@ -561,25 +553,18 @@
       </thead>
       <tbody>
         <tr>
-          <td><span class="metric-name">First Contentful Paint</span> <span class="badge badge-average">FCP</span></td>
-          <td class="metric-value">3.4 s</td>
-          <td class="arrow-col">→</td>
-          <td class="metric-value improved">3.2 s</td>
-          <td><span class="delta delta-good">↓ 0.2s</span></td>
-        </tr>
-        <tr>
           <td><span class="metric-name">Largest Contentful Paint</span> <span class="badge badge-fail">LCP</span></td>
           <td class="metric-value">18.5 s</td>
           <td class="arrow-col">→</td>
-          <td class="metric-value improved">7.6 s</td>
-          <td><span class="delta delta-good">↓ 10.9s</span></td>
+          <td class="metric-value improved">10.9 s</td>
+          <td><span class="delta delta-good">↓ 7.6s</span></td>
         </tr>
         <tr>
           <td><span class="metric-name">Total Blocking Time</span> <span class="badge badge-fail">TBT</span></td>
           <td class="metric-value">1,080 ms</td>
           <td class="arrow-col">→</td>
-          <td class="metric-value improved">930 ms</td>
-          <td><span class="delta delta-good">↓ 150ms</span></td>
+          <td class="metric-value improved">590 ms</td>
+          <td><span class="delta delta-good">↓ 490ms</span></td>
         </tr>
         <tr>
           <td><span class="metric-name">Cumulative Layout Shift</span> <span class="badge badge-pass">CLS</span></td>
@@ -592,43 +577,8 @@
           <td><span class="metric-name">Speed Index</span> <span class="badge badge-fail">SI</span></td>
           <td class="metric-value">12.8 s</td>
           <td class="arrow-col">→</td>
-          <td class="metric-value improved">9.7 s</td>
-          <td><span class="delta delta-good">↓ 3.1s</span></td>
-        </tr>
-        <tr>
-          <td><span class="metric-name">Time to Interactive</span> <span class="badge badge-fail">TTI</span></td>
-          <td class="metric-value">44.6 s</td>
-          <td class="arrow-col">→</td>
-          <td class="metric-value improved">39.9 s</td>
-          <td><span class="delta delta-good">↓ 4.7s</span></td>
-        </tr>
-        <tr>
-          <td><span class="metric-name">Main-thread Work</span></td>
-          <td class="metric-value">26.7 s</td>
-          <td class="arrow-col">→</td>
-          <td class="metric-value improved">8.4 s</td>
-          <td><span class="delta delta-good">↓ 18.3s</span></td>
-        </tr>
-        <tr>
-          <td><span class="metric-name">JavaScript Execution Time</span></td>
-          <td class="metric-value">6.6 s</td>
-          <td class="arrow-col">→</td>
-          <td class="metric-value improved">3.6 s</td>
-          <td><span class="delta delta-good">↓ 3.0s</span></td>
-        </tr>
-        <tr>
-          <td><span class="metric-name">Server Response Time</span> <span class="badge badge-pass">TTFB</span></td>
-          <td class="metric-value">20 ms</td>
-          <td class="arrow-col">→</td>
-          <td class="metric-value neutral">20 ms</td>
-          <td><span class="delta delta-neutral">—</span></td>
-        </tr>
-        <tr>
-          <td><span class="metric-name">Network Payload</span></td>
-          <td class="metric-value">42,242 KiB</td>
-          <td class="arrow-col">→</td>
-          <td class="metric-value improved">8,774 KiB</td>
-          <td><span class="delta delta-good">↓ 33,468 KiB</span></td>
+          <td class="metric-value improved">11.2 s</td>
+          <td><span class="delta delta-good">↓ 1.6s</span></td>
         </tr>
       </tbody>
     </table>
